@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 1. Pseudo-class: Change color on hover */
+        .btn {
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            transition: 0.3s;
+        }
+    
+        .btn:hover {
+            background-color: #2ecc71;
+            cursor: pointer;
+        }
+    
+        /* 2. Pseudo-element: Add a quote mark before text */
+        blockquote::before {
+            content: "“";
+            font-size: 2em;
+            color: gray;
+        }
+    
+        /* 3. Advanced Selector: Target only the first item in the list */
+        ul li:first-child {
+            font-weight: bold;
+            color: orange;
+        }
+    
+        /* 4. Attribute Selector: Style only the text input */
+        input[type="text"] {
+            border: 2px solid #333;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+<h2>Interactive Elements</h2>
+<button class="btn">Hover Over Me!</button>
+
+<br><br>
+
+<blockquote>This is a quote styled with a pseudo-element.</blockquote>
+
+<h3>Learning List (First item is orange via nth-child):</h3>
+<ul>
+    <li>Advanced Selectors</li>
+    <li>Pseudo-classes</li>
+    <li>Pseudo-elements</li>
+</ul>
+
+<h3>Attribute Selector Test:</h3>
+<input type="text" placeholder="I am styled">
+<input type="checkbox"> (I am not styled)
+</body>
+</html>
